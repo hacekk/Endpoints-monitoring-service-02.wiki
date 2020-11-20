@@ -16,3 +16,11 @@ The service should allow you to
 
 
 
+## TODO
+
+- Full CRUD for users
+- List of monitored URLs for particular user with the possibility of CRUD operations
+- URLs monitoring service
+
+
+
