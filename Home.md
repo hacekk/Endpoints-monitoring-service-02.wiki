@@ -1,4 +1,4 @@
-# Welcome to the Endpoints-monitoring-service-02 wiki!
+# Welcome to the Endpoints-monitoring-service wiki!
 
 ## Task description:
 
